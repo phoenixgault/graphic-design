@@ -9,8 +9,8 @@ A collection of graphic design and creative projects developed under my personal
 - Logo design and brand identity
 - Graphic design and visual communication
 - Digital illustration and artwork
-- Branding concepts and redesigns
-- Creative experimentation and design development
+- Watercolour
+- Sketches
 
 ## Selected Projects
 
