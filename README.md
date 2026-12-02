@@ -2,7 +2,7 @@
 
 ## About
 
-A collection of graphic design and creative projects developed under my personal brand, Designs By Phoenix. This repository showcases my development in visual communication, branding, logo design and digital artwork.
+A collection of graphic design and creative projects developed under my personal brand, Designs By Phoenix. This repository showcases my development in visual communication, branding, logo design and digital artwork. For the best view of my work I recommend visiting my portfolio however I have attached a variety of examples to this repository.
 
 ## Areas of Work
 
